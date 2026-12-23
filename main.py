@@ -4,47 +4,11 @@ from tool_registry import execute_tool
 
 
 def main():
-
-    print("==========================================")
-    print("       SALES OUTREACH AGENT")
-    print("==========================================")
-
-    # Step 1: Read and validate prospects
-    print("\n========== PROSPECT CSV ==========")
-
     prospects = read_prospects()
 
-    # Step 2: Company search and LinkedIn enrichment
-    print("\n========== PROSPECT ENRICHMENT ==========")
+    acme_result = execute_tool("search_company", "Acme")
 
-    for prospect in prospects:
-
-        company = prospect["company"]
-
-        print(f"\nCompany: {company}")
-        print(f"Contact: {prospect['contact_name']}")
-
-        # Mock company search
-        search_result = execute_tool(
-            "search_company",
-            company
-        )
-
-        print("Company Search:")
-        print(search_result)
-
-        # Mock LinkedIn enrichment
-        linkedin_result = execute_tool(
-            "enrich_linkedin",
-            prospect
-        )
-
-        print("LinkedIn Summary:")
-        print(linkedin_result["linkedin_summary"])
-
-    print("\n==========================================")
-    print("SALES OUTREACH AGENT COMPLETED")
-    print("==========================================")
+    print(f"search_company('Acme') -> {{news: {acme_result['news']}, products: {acme_result['products']}, pain_points: {acme_result['pain_points']}}}")
 
 
 if __name__ == "__main__":
