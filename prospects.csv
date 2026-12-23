@@ -1,0 +1,12 @@
+﻿company,contact_name,email,industry,size
+Acme,Arun Kumar,arun@acme.com,Technology,Medium
+Globex,Priya Sharma,priya@globex.com,Software,Large
+Initech,Rahul Kumar,rahul@initech.com,IT Services,Medium
+TechNova,Divya Raj,divya@technova.com,Technology,Small
+CloudBase,Vikram Singh,vikram@cloudbase.com,Cloud Computing,Large
+DataSphere,Anita Rao,anita@datasphere.com,Analytics,Medium
+FinEdge,Karthik Raj,karthik@finedge.com,Finance,Small
+SmartWorks,Meena Das,meena@smartworks.com,Automation,Large
+NextGen,Santhosh Kumar,santhosh@nextgen.com,Software,Medium
+BrightTech,Lakshmi Devi,lakshmi@brighttech.com,Technology,Small
+InvalidCorp,Test User,invalid-email,Technology,Small

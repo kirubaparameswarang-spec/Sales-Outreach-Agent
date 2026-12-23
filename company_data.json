@@ -1,0 +1,53 @@
+
+{
+    "Acme": {
+        "news": ["Acme announced a digital transformation initiative."],
+        "products": ["Business automation software", "Cloud management platform"],
+        "pain_points": ["Manual business processes", "Difficulty integrating existing systems"]
+    },
+    "Globex": {
+        "news": ["Globex announced its international expansion."],
+        "products": ["Enterprise software", "Cloud storage solutions"],
+        "pain_points": ["High infrastructure costs", "Complex enterprise workflows"]
+    },
+    "Initech": {
+        "news": ["Initech launched a new IT consulting division."],
+        "products": ["IT consulting", "Software development services"],
+        "pain_points": ["Project delivery delays", "Manual reporting processes"]
+    },
+    "TechNova": {
+        "news": ["TechNova introduced a new technology platform."],
+        "products": ["Technology solutions", "Custom software"],
+        "pain_points": ["Limited automation", "Scaling business operations"]
+    },
+    "CloudBase": {
+        "news": ["CloudBase expanded its cloud services."],
+        "products": ["Cloud hosting", "Cloud security"],
+        "pain_points": ["Cloud migration complexity", "Infrastructure management"]
+    },
+    "DataSphere": {
+        "news": ["DataSphere announced a new analytics platform."],
+        "products": ["Business intelligence", "Data analytics software"],
+        "pain_points": ["Data integration challenges", "Slow reporting"]
+    },
+    "FinEdge": {
+        "news": ["FinEdge launched a digital finance solution."],
+        "products": ["Financial management software", "Payment automation"],
+        "pain_points": ["Manual financial operations", "Payment processing delays"]
+    },
+    "SmartWorks": {
+        "news": ["SmartWorks expanded its automation solutions."],
+        "products": ["Workflow automation", "Enterprise productivity tools"],
+        "pain_points": ["Repetitive manual tasks", "Low operational efficiency"]
+    },
+    "NextGen": {
+        "news": ["NextGen announced a new software development initiative."],
+        "products": ["Software development platform", "Product engineering"],
+        "pain_points": ["Slow development cycles", "Product delivery challenges"]
+    },
+    "BrightTech": {
+        "news": ["BrightTech announced new technology partnerships."],
+        "products": ["Technology consulting", "Digital transformation solutions"],
+        "pain_points": ["Legacy systems", "Technology integration difficulties"]
+    }
+}
